@@ -49,10 +49,10 @@
     "test": "oxfmt --check && oxlint && node --test test/*.test.js"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "oxfmt": "^0.78.0",
-    "oxlint": "^1.93.0",
-    "sharp": "^0.35.5",
+    "@types/node": "^26.6.11",
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.95.0",
+    "sharp": "^0.35.6",
     "typescript": "^7.0.2"
   },
   "engines": {
